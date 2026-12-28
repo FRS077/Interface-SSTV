@@ -1,0 +1,13 @@
+RNFA-SSTV rev A - Interface SSTV USB isolée
+
+1_Documentation      Guide d'utilisation (avec plans CB et FT-710), documentation technique, schéma
+2_Projet_KiCad       Ouvrir RNFA-SSTV.kicad_pro (KiCad 7 ou plus récent)
+3_Fabrication        Gerber, nomenclature, placement, plan d'implantation, modèle 3D
+4_Images_et_logo     Vues de la carte et logo (SVG et PNG)
+5_Boitier            3 boîtiers à imprimer en 3D (3MF, STL, STEP) et leur notice
+
+Lire "Mise en service" dans la documentation technique avant le premier branchement.
+
+Licence : gratuit pour un usage non commercial (CC BY-NC-SA 4.0, fichier LICENSE).
+Usage commercial : accord écrit obligatoire (LICENCE-COMMERCIALE.md).
+Contact : Romuald, FRS077, RNFA - rnfa.fr - contact.amc62@orange.fr

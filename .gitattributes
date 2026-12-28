@@ -1,2 +1,11 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+*.kicad_pcb text eol=lf
+*.kicad_sch text eol=lf
+*.kicad_pro text eol=lf
+*.kicad_mod text eol=lf
+*.kicad_sym text eol=lf
+*.step binary
+*.stl binary
+*.3mf binary
+*.zip binary
+*.pdf binary
+*.png binary

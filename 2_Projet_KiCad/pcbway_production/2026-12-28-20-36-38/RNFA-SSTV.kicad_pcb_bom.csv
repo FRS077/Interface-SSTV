@@ -1,0 +1,40 @@
+﻿Designator,Quantity,Value,Footprint,Package,MPN,DNP,Mount_Type
+C1,1,4.7uF,C_0805_2012Metric,,,,smt
+"C10, C13, C15, C19, C2, C21, C23, C4, C6, C7",10,100nF,C_0603_1608Metric,,,,smt
+"C11, C12, C14, C16, C3",5,10uF,C_0805_2012Metric,,,,smt
+"C17, C20, C22, C24, C26, C27, C5, C9",8,1uF,C_0603_1608Metric,,,,smt
+"C18, C8",2,1nF,C_0603_1608Metric,,,,smt
+C25,1,470pF,C_0603_1608Metric,,,,smt
+D1,1,BLEUE PWR,LED_0805_2012Metric,,,,smt
+"D2, D4, D5",3,BAT54,D_SOD-123,,,,smt
+D3,1,ROUGE TX,LED_0805_2012Metric,,,,smt
+D6,1,VERTE RX,LED_0805_2012Metric,,,,smt
+F1,1,500mA,Fuse_1206_3216Metric,,,,smt
+FB1,1,600R,L_0603_1608Metric,,,,smt
+J1,1,USB-C 16P,TYPE-C-31-M-12,,,,smt
+J2,1,MINI-DIN 6 RADIO,DS1093-01-PN60,,,,tht
+"JP1, JP2",2,1200 / 9600,CAVALIER_1x03,,,,tht
+OC1,1,TLP175A,MFSOP6-4,,,,smt
+Q1,1,MMBT3906,SOT-23,,,,smt
+Q2,1,MMBT3904,SOT-23,,,,smt
+"R1, R2",2,5.1k,R_0603_1608Metric,,,,smt
+"R10, R11, R20, R24, R3, R7, R8, R9",8,1k,R_0603_1608Metric,,,,smt
+"R12, R4",2,10k,R_0603_1608Metric,,,,smt
+R13,1,560,R_0603_1608Metric,,,,smt
+"R14, R15, R18",3,100k,R_0603_1608Metric,,,,smt
+"R16, R5, R6",3,4.7k,R_0603_1608Metric,,,,smt
+R17,1,220k,R_0603_1608Metric,,,,smt
+R19,1,2.2M,R_0603_1608Metric,,,,smt
+R21,1,47k,R_0603_1608Metric,,,,smt
+R22,1,33k,R_0603_1608Metric,,,,smt
+R23,1,12k,R_0603_1608Metric,,,,smt
+"R25, R26",2,39,R_0603_1608Metric,,,,smt
+RV1,1,10k NIVEAU TX,TC33X,,,,smt
+RV2,1,10k NIVEAU RX,TC33X,,,,smt
+"T1, T2",2,SM-LP-5001,SM-LP-5001,,,,smt
+U1,1,USBLC6-2SC6,SOT-23-6,,,,smt
+U2,1,CH334R,QSOP-16_3.9x4.9mm_P0.635mm,,,,smt
+U3,1,CH340C,SOIC-16_3.9x9.9mm_P1.27mm,,,,smt
+U4,1,CM108B,LQFP-48_7x7mm_P0.5mm,,,,smt
+U5,1,MCP6002,SOIC-8_3.9x4.9mm_P1.27mm,,,,smt
+Y1,1,12MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,,,,smt

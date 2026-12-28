@@ -1,0 +1,37 @@
+BOÎTIERS RNFA-SSTV À IMPRIMER EN 3D
+
+1_Classique   76 x 45 x 23 mm   le plus simple
+2_Galet       76 x 45 x 24 mm   bords arrondis
+3_Mobile      76 x 67 x 23 mm   4 pattes à visser (voiture, CB)
+
+QUEL FICHIER OUVRIR
+- complet.3mf : le plus simple. Le fond, le couvercle et le logo sont déjà
+  placés. Choisir la couleur de chaque pièce dans le logiciel d'impression.
+- fond.stl + couvercle.stl : impression en une seule couleur.
+  Le logo et les textes sont alors en creux.
+- logo_2e_couleur.stl : à utiliser avec couvercle.stl pour une imprimante
+  à deux couleurs. Ne pas l'imprimer seul.
+- .step : seulement pour modifier le boîtier (le logo n'y est pas).
+
+RÉGLAGES CONSEILLÉS
+- Les pièces sont déjà dans le bon sens : le couvercle est à l'envers,
+  logo contre le plateau. Ne pas les retourner.
+- Buse 0,4 mm, couches de 0,2 mm, 3 parois, remplissage 20 %.
+- Pas de support normalement.
+- Matière : PLA pour la maison ; PETG ou ASA pour la voiture
+  (le PLA se déforme à la chaleur derrière un pare-brise).
+- Environ 25 à 35 g de matière par boîtier.
+
+MONTAGE
+1. Poser la carte dans le fond, USB-C et mini-DIN face à leurs ouvertures.
+2. Régler les cavaliers 1200/9600 AVANT de fermer.
+3. Mettre le couvercle.
+4. Visser par-dessous : 4 vis M2,5 x 12 mm, tête cylindrique de 5 mm maximum
+   et 2,2 mm de haut maximum. Elles se vissent directement dans le plastique :
+   serrer doucement.
+5. Réglages TX et RX : petit tournevis de 2 à 3 mm par les deux trous.
+
+À SAVOIR
+Aucun boîtier n'a encore été imprimé. L'ajustement a été contrôlé
+sur ordinateur avec le modèle 3D de la carte. Imprimer un seul exemplaire
+d'abord, et essayer la carte et les deux fiches.
